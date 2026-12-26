@@ -30,6 +30,7 @@
     "embla-carousel": ">=8.0.0 <9.0.0",
     "embla-carousel-angular": "^22.0.0",
     "ngx-scrollbar": "^19.1.5",
+    "rxdb": "^17.7.2",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },
