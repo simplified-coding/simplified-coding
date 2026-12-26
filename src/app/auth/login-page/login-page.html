@@ -1,0 +1,23 @@
+<main class="h-max flex justify-center items-center">
+    <hlm-card class="w-full max-w-md">
+        <hlm-card-header>
+            <h3 hlmCardTitle>Select a Provider</h3>
+            <p hlmCardDescription>To login to your Simplified Coding account, select the provider you want to use to get started, no extra passwords needed!</p>
+        </hlm-card-header>
+
+        <div hlmCardContent>
+            @for (provider of providers(); track $index) {
+                <div hlmButtonGroup class="my-2 w-full">
+                    <img [src]="provider.icon" class="w-12 h-12 object-scale-down" hlmButtonGroupText/>
+                    <button hlmBtn class="h-12 flex-1" variant="outline"
+                        (click)="loginWith(provider)"
+                    >Login with {{provider.displayName}}</button>
+                </div>
+            }
+        </div>
+
+        <hlm-card-footer>
+            <p>Each provider is associated to a different account, make sure you use the same Provider!</p>
+        </hlm-card-footer>
+    </hlm-card>
+</main>

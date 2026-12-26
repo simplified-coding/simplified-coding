@@ -1,0 +1,22 @@
+<nav hlmNavigationMenu class="m-4 px-4 border-b pb-2 max-w-none flex">
+  <div class="flex items-center">
+    <img class="w-12 h-12 bg-gray-700 mr-1" src="/logo.png" />
+    <a href="/" class="text-2xl font-semibold ml-1 mr-2 border-b-2 border-transparent hover:border-current transition-colors duration-200">Simplified Coding</a>
+  </div>
+
+  <ul hlmNavigationMenuList class="flex-none mx-4">
+    <li hlmNavigationMenuItem class="mx-1"><a hlmNavigationMenuLink routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Home</a></li>
+    <li hlmNavigationMenuItem class="mx-1"><a hlmNavigationMenuLink routerLink="/about" routerLinkActive="active">About</a></li>
+    <li hlmNavigationMenuItem class="mx-1"><a hlmNavigationMenuLink routerLink="/courses" routerLinkActive="active">Courses</a></li>
+  </ul>
+
+  <span class="flex-auto"></span>
+
+  <ul hlmNavigationMenuList class="flex-none">
+    <li hlmNavigationMenuItem><a hlmNavigationMenuLink routerLink="/auth/login">Login</a></li>
+  </ul>
+</nav>
+
+<router-outlet />
+
+<hlm-toaster />
