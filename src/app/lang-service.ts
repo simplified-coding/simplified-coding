@@ -1,7 +1,9 @@
-import { Service } from '@angular/core';
+import { inject, LOCALE_ID, Service } from '@angular/core';
 import { of } from 'rxjs';
 
 @Service()
 export class LangService {
-    currentLanguage$ = of('el-GR');
+    private readonly currentLocale = inject(LOCALE_ID);
+
+    currentLanguage$ = of(this.currentLocale);
 }

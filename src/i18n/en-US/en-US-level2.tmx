@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE tmx SYSTEM "tmx14.dtd">
+<tmx version="1.4">
+  <header creationtool="OmegaT" o-tmf="OmegaT TMX" adminlang="EN-US" datatype="plaintext" creationtoolversion="6.1.1_0_9a3f59119" segtype="sentence" srclang="el-GR"/>
+  <body>
+<!-- Default translations -->
+    <tu>
+      <tuv xml:lang="el-GR">
+        <seg>Αρχική</seg>
+      </tuv>
+      <tuv xml:lang="en-US" changeid="marios" changedate="20261227T100213Z" creationid="marios" creationdate="20261227T100213Z">
+        <seg>Home</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="el-GR">
+        <seg>Μαθήματα</seg>
+      </tuv>
+      <tuv xml:lang="en-US" changeid="marios" changedate="20261227T100215Z" creationid="marios" creationdate="20261227T100215Z">
+        <seg>Courses</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="el-GR">
+        <seg>Σχετικά με Εμάς</seg>
+      </tuv>
+      <tuv xml:lang="en-US" changeid="marios" changedate="20261227T100214Z" creationid="marios" creationdate="20261227T100214Z">
+        <seg>About Us</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="el-GR">
+        <seg>Σύνδεση</seg>
+      </tuv>
+      <tuv xml:lang="en-US" changeid="marios" changedate="20261227T100644Z" creationid="marios" creationdate="20261227T100644Z">
+        <seg>Login</seg>
+      </tuv>
+    </tu>
+<!-- Alternative translations -->
+  </body>
+</tmx>

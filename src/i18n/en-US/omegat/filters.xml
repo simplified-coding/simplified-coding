@@ -1,0 +1,255 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<filters removeTags="true" removeSpacesNonseg="true" preserveSpaces="false" ignoreFileContext="false">
+  <filter className="org.omegat.filters3.xml.xliff.XLIFFFilter" enabled="false">
+    <files sourceFilenameMask="*.xlf" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.xliff" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.sdlxliff" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.android.AndroidFilter" enabled="true">
+    <files sourceFilenameMask="*.xml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.xhtml.XHTMLFilter" enabled="true">
+    <files sourceFilenameMask="*.html" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.xhtml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.xht" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.helpandmanual.HelpAndManualFilter" enabled="true">
+    <files sourceFilenameMask="*.xml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.hmxp" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.properties.PropertiesFilter" enabled="true">
+    <files sourceFilenameMask="*.xml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.schematron.SchematronFilter" enabled="true">
+    <files sourceFilenameMask="*.sch" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.relaxng.RelaxNGFilter" enabled="true">
+    <files sourceFilenameMask="*.rng" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.camtasiawindows.CamtasiaWindowsFilter" enabled="true">
+    <files sourceFilenameMask="*.camproj" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.docbook.DocBookFilter" enabled="true">
+    <files sourceFilenameMask="*.xml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.dbk" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.opendoc.OpenDocFilter" enabled="true">
+    <files sourceFilenameMask="*.sx?" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.st?" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.od?" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.ot?" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.openxml.OpenXMLFilter" enabled="true">
+    <files sourceFilenameMask="*.doc?" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.dotx" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.xls?" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.ppt?" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.vsdx" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.resx.ResXFilter" enabled="true">
+    <files sourceFilenameMask="*.??-??.resx" targetFilenamePattern="${nameOnly}.${targetLocaleLCID}.resx"/>
+    <files sourceFilenameMask="*.??.resx" targetFilenamePattern="${nameOnly}.${targetLocaleLCID}.resx"/>
+    <files sourceFilenameMask="*.resx" targetFilenamePattern="${nameOnly}.${targetLocaleLCID}.resx"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.wix.WiXFilter" enabled="true">
+    <files sourceFilenameMask="*.wxl" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.typo3.Typo3Filter" enabled="true">
+    <files sourceFilenameMask="*.xml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.l10nmgr.L10nmgrFilter" enabled="true">
+    <files sourceFilenameMask="*.xml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.svg.SvgFilter" enabled="true">
+    <files sourceFilenameMask="*.svg" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.xml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.infix.InfixFilter" enabled="true">
+    <files sourceFilenameMask="*.xml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.flash.FlashFilter" enabled="true">
+    <files sourceFilenameMask="*.xml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.visio.VisioFilter" enabled="true">
+    <files sourceFilenameMask="*.vdx" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.xmlspreadsheet.XMLSpreadsheetFilter" enabled="true">
+    <files sourceFilenameMask="*.xml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.wordpress.WordpressFilter" enabled="true">
+    <files sourceFilenameMask="*.xml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters3.xml.scribus.ScribusFilter" enabled="true">
+    <files sourceFilenameMask="*.sla" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters2.text.TextFilter" enabled="true">
+    <files sourceFilenameMask="*.txt" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.txt1" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}" sourceEncoding="ISO-8859-1" targetEncoding="ISO-8859-1"/>
+    <files sourceFilenameMask="*.txt2" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}" sourceEncoding="ISO-8859-2" targetEncoding="ISO-8859-2"/>
+    <files sourceFilenameMask="*.utf8" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}" sourceEncoding="UTF-8" targetEncoding="UTF-8"/>
+  </filter>
+  <filter className="org.omegat.filters2.latex.LatexFilter" enabled="true">
+    <files sourceFilenameMask="*.tex" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.latex" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters2.po.PoFilter" enabled="true">
+    <files sourceFilenameMask="*.po" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}" sourceEncoding="UTF-8" targetEncoding="UTF-8"/>
+    <files sourceFilenameMask="*.pot" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}" sourceEncoding="UTF-8" targetEncoding="UTF-8"/>
+  </filter>
+  <filter className="org.omegat.filters2.rc.RcFilter" enabled="true">
+    <files sourceFilenameMask="*.rc" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters2.moodlephp.MoodlePHPFilter" enabled="true">
+    <files sourceFilenameMask="*.php" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters2.mozdtd.MozillaDTDFilter" enabled="true">
+    <files sourceFilenameMask="*.dtd" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters2.mozlang.MozillaLangFilter" enabled="true">
+    <files sourceFilenameMask="*.lang" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters2.text.bundles.ResourceBundleFilter" enabled="true">
+    <files sourceFilenameMask="*.properties" targetFilenamePattern="${nameOnly}_${targetLocale}.${extension}" sourceEncoding="UTF-8" targetEncoding="UTF-8"/>
+  </filter>
+  <filter className="org.omegat.filters2.text.mozftl.MozillaFTLFilter" enabled="true">
+    <files sourceFilenameMask="*.ftl" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}" sourceEncoding="UTF-8" targetEncoding="UTF-8"/>
+  </filter>
+  <filter className="org.omegat.filters2.html2.HTMLFilter2" enabled="true">
+    <files sourceFilenameMask="*.htm" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}" targetEncoding="UTF-8"/>
+    <files sourceFilenameMask="*.html" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}" targetEncoding="UTF-8"/>
+    <files sourceFilenameMask="*.xhtml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}" targetEncoding="UTF-8"/>
+    <files sourceFilenameMask="*.xht" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}" targetEncoding="UTF-8"/>
+  </filter>
+  <filter className="org.omegat.filters2.hhc.HHCFilter2" enabled="true">
+    <files sourceFilenameMask="*.hhc" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.hhk" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters2.text.ini.INIFilter" enabled="true">
+    <files sourceFilenameMask="*.ini" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.lng" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.strings" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}" sourceEncoding="UTF-8" targetEncoding="UTF-8"/>
+  </filter>
+  <filter className="org.omegat.filters2.text.dokuwiki.DokuWikiFilter" enabled="true">
+    <files sourceFilenameMask="*.txt" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}" sourceEncoding="UTF-8" targetEncoding="UTF-8"/>
+  </filter>
+  <filter className="org.omegat.filters2.text.magento.MagentoFilter" enabled="true">
+    <files sourceFilenameMask="*.csv" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}" targetEncoding="UTF-8"/>
+  </filter>
+  <filter className="org.omegat.filters2.text.ilias.ILIASFilter" enabled="true">
+    <files sourceFilenameMask="*.lang" targetFilenamePattern="ilias_${targetLanguageCode}.${extension}" targetEncoding="UTF-8"/>
+    <files sourceFilenameMask="*.lang.local" targetFilenamePattern="ilias_${targetLanguageCode}.${extension}" targetEncoding="UTF-8"/>
+  </filter>
+  <filter className="org.omegat.filters2.text.yaml.YamlFilter" enabled="true">
+    <files sourceFilenameMask="*.yml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.yaml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters2.pdf.PdfFilter" enabled="true">
+    <files sourceFilenameMask="*.pdf" targetFilenamePattern="${nameOnly}.txt"/>
+  </filter>
+  <filter className="org.omegat.filters2.subtitles.SrtFilter" enabled="true">
+    <files sourceFilenameMask="*.srt" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters2.subtitles.SbvFilter" enabled="true">
+    <files sourceFilenameMask="*.sbv" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters2.subtitles.WebVttFilter" enabled="true">
+    <files sourceFilenameMask="*.vtt" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters2.xtagqxp.XtagFilter" enabled="true">
+    <files sourceFilenameMask="*.tag" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}" sourceEncoding="UTF-16LE" targetEncoding="UTF-16LE"/>
+    <files sourceFilenameMask="*.xtg" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}" sourceEncoding="UTF-16LE" targetEncoding="UTF-16LE"/>
+  </filter>
+  <filter className="org.omegat.filters4.xml.openxml.MsOfficeFileFilter" enabled="true">
+    <files sourceFilenameMask="*.doc?" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.dotx" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.xls?" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.ppt?" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.vsdx" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters4.xml.xliff.Xliff1Filter" enabled="false">
+    <files sourceFilenameMask="*.xlf" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.xliff" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters4.xml.xliff.Xliff2Filter" enabled="false">
+    <files sourceFilenameMask="*.xlf" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.xliff" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters4.xml.xliff.SdlXliff" enabled="true">
+    <files sourceFilenameMask="*.sdlxliff" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="org.omegat.filters4.xml.xliff.SdlProject" enabled="true">
+    <files sourceFilenameMask="*.sdlppx" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="net.sf.okapi.lib.omegat.XLIFFFilter" enabled="true">
+    <files sourceFilenameMask="*.xlf" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.xliff" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.mxliff" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.mqxliff" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="net.sf.okapi.lib.omegat.XLIFF2Filter" enabled="true">
+    <files sourceFilenameMask="*.xlf" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="net.sf.okapi.lib.omegat.DoxygenFilter" enabled="true">
+    <files sourceFilenameMask="*.h" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.c" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.cpp" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.java" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.py" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.m" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="net.sf.okapi.lib.omegat.TTXFilter" enabled="true">
+    <files sourceFilenameMask="*.ttx" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="net.sf.okapi.lib.omegat.YAMLFilter" enabled="true">
+    <files sourceFilenameMask="*.yaml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.yml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="net.sf.okapi.lib.omegat.MarkdownFilter" enabled="true">
+    <files sourceFilenameMask="*.md" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="net.sf.okapi.lib.omegat.IDMLFilter" enabled="true">
+    <files sourceFilenameMask="*.idml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="net.sf.okapi.lib.omegat.XMLFilter" enabled="true">
+    <files sourceFilenameMask="*.xml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="net.sf.okapi.lib.omegat.TSFilter" enabled="true">
+    <files sourceFilenameMask="*.ts" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="net.sf.okapi.lib.omegat.OpenXMLFilter" enabled="true">
+    <files sourceFilenameMask="*.docx" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.docm" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.dotx" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.dotm" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.pptx" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.pptm" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.ppsx" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.ppsm" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.potx" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.potm" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.xlsx" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.xlsm" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.xltx" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.xltm" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.vsdx" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+    <files sourceFilenameMask="*.vsdm" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="net.sf.okapi.lib.omegat.SDLXLIFFFilter" enabled="true">
+    <files sourceFilenameMask="*.sdlxliff" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="net.sf.okapi.lib.omegat.TXMLFilter" enabled="true">
+    <files sourceFilenameMask="*.txml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="net.sf.okapi.lib.omegat.TransifexFilter" enabled="true">
+    <files sourceFilenameMask="*.txp" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="net.sf.okapi.lib.omegat.HTMLFilter" enabled="true">
+    <files sourceFilenameMask="*.html" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="net.sf.okapi.lib.omegat.XMLStreamFilter" enabled="true">
+    <files sourceFilenameMask="*.xml" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+  <filter className="net.sf.okapi.lib.omegat.JSONFilter" enabled="true">
+    <files sourceFilenameMask="*.json" targetFilenamePattern="${nameOnly}.${targetLanguage}.${extension}"/>
+  </filter>
+</filters>

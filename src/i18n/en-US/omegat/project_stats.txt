@@ -1,0 +1,14 @@
+12/27/26, 12:12 PM
+Project Statistics
+
+                 	Segments	Words	Characters (w/o spaces)	Characters (w/ spaces)	#Files	
+Total:           	       4	    6	                     34	                    36	     1	
+Remaining:       	       0	    0	                      0	                     0	     0	
+Unique:          	       4	    6	                     34	                    36	     1	
+Unique Remaining:	       0	    0	                      0	                     0	     0	
+
+
+Individual File Statistics:
+
+File Name   	Total Segments	Remaining Segments	Unique Segments	Unique Remaining Segments	Total Words	Remaining Words	Unique Words	Unique Remaining Words	Total Characters (w/o spaces)	Remaining Characters (w/o spaces)	Unique Characters (w/o spaces)	Unique Remaining Characters (w/o spaces)	Total Characters (w/ spaces)	Remaining Characters (w/ spaces)	Unique Characters (w/ spaces)	Unique Remaining Characters (w/ spaces)	
+messages.xlf	             4	                 0	              4	                        0	          6	              0	           6	                     0	                           34	                                0	                            34	                                       0	                          36	                               0	                           36	                                      0	

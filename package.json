@@ -6,7 +6,8 @@
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "gen:i18n": "ng extract-i18n --output-path src/i18n/source/"
   },
   "private": true,
   "packageManager": "pnpm@10.32.1",
@@ -38,6 +39,7 @@
     "@angular/build": "^22.3.1",
     "@angular/cli": "^22.3.1",
     "@angular/compiler-cli": "^22.3.0",
+    "@angular/localize": "^22.3.4",
     "@spartan-ng/cli": "^1.11.3",
     "@tailwindcss/postcss": "^4.1.12",
     "jsdom": "^31.0.0",
