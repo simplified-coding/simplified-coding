@@ -15,8 +15,6 @@ export const appConfig: ApplicationConfig = {
       const courseService = inject(CourseService);
       await courseService.initialize();
       await courseService.sync();
-
-      await courseService.getCourses();
     })
   ]
 };
