@@ -43,12 +43,18 @@ export class CourseService {
         addRxPlugin(RxDBMigrationSchemaPlugin)
         const {courses, translations} = await this.database.addCollections({
             courses: {
-                schema: DbCourseSchemaRx
+                schema: DbCourseSchemaRx,
+                migrationStrategies: {
+                    1: function(old) { return old; },
+                    2: function(old) { return old; }
+                }
             },
             translations: {
                 schema: DbCourseTranslationSchemaRx,
                 migrationStrategies: {
-                    1: function(old) { return old; }
+                    1: function(old) { return old; },
+                    2: function(old) { return old; },
+                    3: function(old) { return old; }
                 }
             }
         })

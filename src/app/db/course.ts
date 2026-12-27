@@ -23,22 +23,24 @@ const DbCourseTranslation = z.object({
 
 const Course = DbCourse
     .omit({ updatedAt: true })
-    .extend(DbCourseTranslation.omit({ id: true, courseId: true, updatedAt: true }))
+    .extend(DbCourseTranslation.omit({ id: true, courseId: true, updatedAt: true }).shape)
 
 export type DbCourse = z.infer<typeof DbCourse>
 export const DbCourseSchema = z.toJSONSchema(DbCourse)
+delete DbCourseSchema.$schema;
 export const DbCourseSchemaRx = {
-    version: 0,
+    version: 2,
     primaryKey: 'id',
     ...DbCourseSchema
 } as unknown as RxJsonSchema<DbCourse>;
 
 export type DbCourseTranslation = z.infer<typeof DbCourseTranslation>
 export const DbCourseTranslationSchema = z.toJSONSchema(DbCourseTranslation)
+delete DbCourseTranslationSchema.$schema;
 export const DbCourseTranslationSchemaRx = {
-    version: 1,
+    version: 3,
     primaryKey: 'id',
-    ...DbCourseTranslation
+    ...DbCourseTranslationSchema
 } as unknown as RxJsonSchema<DbCourseTranslation>;
 
 export type Course = z.infer<typeof Course>
