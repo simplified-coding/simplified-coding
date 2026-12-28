@@ -23,7 +23,7 @@ const DbCourseTranslation = z.object({
 
 const Course = DbCourse
     .omit({ updatedAt: true })
-    .extend(DbCourseTranslation.omit({ id: true, courseId: true, updatedAt: true }).shape)
+    .extend(DbCourseTranslation.omit({ id: true, courseId: true, updatedAt: true, lang: true }).shape)
 
 export type DbCourse = z.infer<typeof DbCourse>
 export const DbCourseSchema = z.toJSONSchema(DbCourse)
@@ -47,6 +47,6 @@ export type Course = z.infer<typeof Course>
 
 export function zipCourseAndTranslation(c: DbCourse, t: DbCourseTranslation): Course {
     const { updatedAt: _1, ...courseFields } = c;
-    const { updatedAt: _2, courseId: _3, id: _4, ...translationFields } = t;
+    const { updatedAt: _2, courseId: _3, id: _4, lang: _5, ...translationFields } = t;
     return {...c, ...t};
 }

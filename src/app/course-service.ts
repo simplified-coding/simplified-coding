@@ -188,7 +188,7 @@ export class CourseService {
 
         return dbCourses.flatMap((c) => {
             const t = dbTranslationMap.get(c.id)
-            return t ? [zipCourseAndTranslation(c,t)] : []
+            return t ? [zipCourseAndTranslation(c, t)] : []
         })
     }
 
@@ -203,26 +203,26 @@ export class CourseService {
     }
 
     async getDbCourses(): Promise<DbCourse[]> {
-        return this.coursesCollection.find().exec()
+        return (await this.coursesCollection.find().exec()).map(c => c.toJSON())
     }
 
     async getDbCourse(id: number): Promise<DbCourse | null> {
-        return this.coursesCollection.findOne(String(id)).exec()
+        return (await this.coursesCollection.findOne(String(id)).exec()).toJSON()
     }
 
     async getDbCourseTranslations(): Promise<DbCourseTranslation[]> {       
-        return this.translationsCollection.find({
+        return (await this.translationsCollection.find({
             selector: { lang: this.language }
-        }).exec();
+        }).exec()).map(c => c.toJSON());
     }
 
     async getDbCourseTranslation(id: number): Promise<DbCourseTranslation | null> {
-        return this.translationsCollection.findOne(String(id)).exec()
+        return this.translationsCollection.findOne(String(id)).exec().then(c => c.toJSON())
     }
 
     async getDbCourseTranslationForCourse(courseId: number): Promise<DbCourseTranslation | null> {
         return this.translationsCollection.findOne({
             selector: { courseId: String(courseId), lang: this.language }
-        }).exec()
+        }).exec().then(c => c.toJSON())
     }
 }

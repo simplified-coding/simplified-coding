@@ -1,0 +1,38 @@
+<main class="m-4">
+    <ul class="list-none flex flex-col items-center">
+        @for (course of courses | async; track course.id) {
+            <li class="my-4 mx-2 w-full max-w-2xl">
+                <hlm-card>
+                    <hlm-card-header>
+                        <h3 hlmCardTitle>{{ course.title }}</h3>
+                        <p hlmCardDescription class="inline-flex items-center gap-1">
+                            <span>{{ course.material }}</span>
+                            <span> ⋅ </span>
+                            <span>Εκτιμώμενη Διάρκεια: </span>
+                            <span>{{ course.duration }}</span>
+                            <span> ⋅ </span>
+                            <app-difficulty-star [count]="course.difficulty"></app-difficulty-star>
+                        </p>
+
+                        <div hlmCardAction>
+                            <ng-icon [name]="course.icon" size="32"></ng-icon>
+                        </div>
+                    </hlm-card-header>
+
+                    <div hlmCardContent>
+                        {{course.description}}
+
+                        <div class="mt-4">
+                            <h4 class="font-semibold">Προϋποθέσεις</h4>
+                            <p>{{course.requirements}}</p>
+                        </div>
+                    </div>
+
+                    <hlm-card-footer>
+                        <a hlmBtn variant="outline" class="w-full" [routerLink]="`/course/${course.id}`">Πληροφορίες Μαθήματος</a>
+                    </hlm-card-footer>
+                </hlm-card>
+            </li>
+        }
+    </ul>
+</main>
