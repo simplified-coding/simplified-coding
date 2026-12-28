@@ -3,6 +3,7 @@ import { HomePage } from './home-page/home-page';
 import { AboutPage } from './about-page/about-page';
 import { LoginPage } from './auth/login-page/login-page';
 import { CallbackPage } from './auth/callback-page/callback-page';
+import { CoursesPage } from './courses-page/courses-page';
 
 export const routes: Routes = [
     {
@@ -20,5 +21,9 @@ export const routes: Routes = [
     {
         path: 'auth/callback',
         component: CallbackPage
+    },
+    {
+        path: 'courses',
+        component: CoursesPage
     }
 ];

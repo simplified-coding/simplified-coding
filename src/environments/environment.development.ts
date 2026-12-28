@@ -1,3 +1,3 @@
 export const environment = {
-    API_GATEWAY: "https://localhost:7229"
+    API_GATEWAY: "https://scdms.simplifiedcoding.org"
 };

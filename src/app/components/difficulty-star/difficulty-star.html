@@ -1,0 +1,5 @@
+<div class="inline-flex items-center mt-1">
+    @for (i of [].constructor(count); track $index) {
+        <ng-icon name="matStarRateFillOutline" size="18" [color]="getColor($index)"></ng-icon>
+    }
+</div>

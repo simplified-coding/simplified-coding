@@ -1,4 +1,4 @@
-import { inject, isDevMode, Service } from '@angular/core';
+import { inject, isDevMode, LOCALE_ID, Service } from '@angular/core';
 
 import { getRxStorageDexie } from 'rxdb/plugins/storage-dexie';
 import { wrappedValidateAjvStorage } from 'rxdb/plugins/validate-ajv';
@@ -7,7 +7,7 @@ import { replicateGraphQL, RxGraphQLReplicationState } from 'rxdb/plugins/replic
 import { environment } from '../environments/environment';
 import { combineLatest, distinctUntilChanged, firstValueFrom, map, Observable, Subscription } from 'rxjs';
 import { RxDBMigrationSchemaPlugin } from 'rxdb/plugins/migration-schema';
-import { LangService } from './lang-service';
+import { Course, DbCourse, DbCourseSchemaRx, DbCourseTranslation, DbCourseTranslationSchemaRx, zipCourseAndTranslation } from './db/course';
 
 interface PullCheckpoint {
     id: number | string,
@@ -16,7 +16,7 @@ interface PullCheckpoint {
 
 @Service()
 export class CourseService {
-    private readonly langService = inject(LangService);
+    private readonly language = inject(LOCALE_ID)
 
     private storage: RxStorage<any, any> = getRxStorageDexie();
     private database: RxDatabase = null!;
@@ -26,12 +26,8 @@ export class CourseService {
     private translationsCollection: RxCollection = null!;
     private translationsReplication: RxGraphQLReplicationState<any, PullCheckpoint | null> = null!;
 
-    private currentLang: string = "";
-
-
     async initialize() {
-        this.currentLang = await firstValueFrom(this.langService.currentLanguage$)
-        console.log("INTL ", this.currentLang)
+        console.log("INTL ", this.language)
 
         if (isDevMode()) {
             const { RxDBDevModePlugin } = await import('rxdb/plugins/dev-mode');
@@ -47,71 +43,18 @@ export class CourseService {
         addRxPlugin(RxDBMigrationSchemaPlugin)
         const {courses, translations} = await this.database.addCollections({
             courses: {
-                schema: {
-                    version: 0,
-                    primaryKey: 'id',
-                    type: 'object',
-                    properties: {
-                        id: {
-                            type: "string",
-                            maxLength: 100
-                        },
-                        icon: {
-                            type: "string"
-                        },
-                        difficulty: {
-                            type: "number"
-                        },
-                        visible: {
-                            type: "boolean"
-                        },
-                        updatedAt: {
-                            type: "number"
-                        }
-                    },
-                    required: ['id', 'icon', 'difficulty', 'visible', 'updatedAt']
+                schema: DbCourseSchemaRx,
+                migrationStrategies: {
+                    1: function(old) { return old; },
+                    2: function(old) { return old; }
                 }
             },
             translations: {
-                schema: {
-                    version: 1,
-                    primaryKey: 'id',
-                    type: 'object',
-                    properties: {
-                        id: {
-                            type: "string",
-                            maxLength: 100
-                        },
-                        courseId: {
-                            type: "string",
-                            maxLength: 100
-                        },
-                        lang: {
-                            type: "string",
-                        },
-                        title: {
-                            type: "string"
-                        },
-                        description: {
-                            type: "string"
-                        },
-                        material: {
-                            type: "string"
-                        },
-                        requirements: {
-                            type: "string"
-                        },
-                        duration: {
-                            type: "string"
-                        },
-                        updatedAt: {
-                            type: "number"
-                        }
-                    },
-                    required: ['id', 'updatedAt']
-                },
+                schema: DbCourseTranslationSchemaRx,
                 migrationStrategies: {
-                    1: function(old) {return old;}
+                    1: function(old) { return old; },
+                    2: function(old) { return old; },
+                    3: function(old) { return old; }
                 }
             }
         })
@@ -151,7 +94,7 @@ export class CourseService {
             query: query,
             operationName: 'PullTranslations',
             variables: {
-                checkpoint, limit, lang: this.currentLang
+                checkpoint, limit, lang: this.language
             }
         };
     }
@@ -236,16 +179,50 @@ export class CourseService {
         });
     }
 
-    // isSyncing$ = combineLatest([
-    //     this.coursesReplication.active$, this.translationsReplication.active$
-    // ]).pipe(
-    //     map(([i1, i2]) => i1 || i2),
-    //     distinctUntilChanged()
-    // );
+    async getCourses(): Promise<Course[]> {
+        const dbCourses = await this.getDbCourses();
+        const dbTranslation = await this.getDbCourseTranslations();
+        const dbTranslationMap = new Map(
+            dbTranslation.map((t) => [t.courseId, t])
+        )
 
-    // TODO: A
-    async getCourses() {
-        const data = await this.translationsCollection.find().exec();
-        console.log(data)
+        return dbCourses.flatMap((c) => {
+            const t = dbTranslationMap.get(c.id)
+            return t ? [zipCourseAndTranslation(c, t)] : []
+        })
+    }
+
+    async getCourse(id: number): Promise<Course | null> {
+        const c = await this.getDbCourse(id)
+        if (c == null) return null;
+
+        const t = await this.getDbCourseTranslation(id)
+        if (t == null) return null;
+
+        return zipCourseAndTranslation(c, t)
+    }
+
+    async getDbCourses(): Promise<DbCourse[]> {
+        return (await this.coursesCollection.find().exec()).map(c => c.toJSON())
+    }
+
+    async getDbCourse(id: number): Promise<DbCourse | null> {
+        return (await this.coursesCollection.findOne(String(id)).exec()).toJSON()
+    }
+
+    async getDbCourseTranslations(): Promise<DbCourseTranslation[]> {       
+        return (await this.translationsCollection.find({
+            selector: { lang: this.language }
+        }).exec()).map(c => c.toJSON());
+    }
+
+    async getDbCourseTranslation(id: number): Promise<DbCourseTranslation | null> {
+        return this.translationsCollection.findOne(String(id)).exec().then(c => c.toJSON())
+    }
+
+    async getDbCourseTranslationForCourse(courseId: number): Promise<DbCourseTranslation | null> {
+        return this.translationsCollection.findOne({
+            selector: { courseId: String(courseId), lang: this.language }
+        }).exec().then(c => c.toJSON())
     }
 }
