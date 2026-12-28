@@ -44,3 +44,9 @@ export const DbCourseTranslationSchemaRx = {
 } as unknown as RxJsonSchema<DbCourseTranslation>;
 
 export type Course = z.infer<typeof Course>
+
+export function zipCourseAndTranslation(c: DbCourse, t: DbCourseTranslation): Course {
+    const { updatedAt: _1, ...courseFields } = c;
+    const { updatedAt: _2, courseId: _3, id: _4, ...translationFields } = t;
+    return {...c, ...t};
+}

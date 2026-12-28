@@ -7,7 +7,7 @@ import { replicateGraphQL, RxGraphQLReplicationState } from 'rxdb/plugins/replic
 import { environment } from '../environments/environment';
 import { combineLatest, distinctUntilChanged, firstValueFrom, map, Observable, Subscription } from 'rxjs';
 import { RxDBMigrationSchemaPlugin } from 'rxdb/plugins/migration-schema';
-import { Course, DbCourse, DbCourseSchemaRx, DbCourseTranslation, DbCourseTranslationSchemaRx } from './db/course';
+import { Course, DbCourse, DbCourseSchemaRx, DbCourseTranslation, DbCourseTranslationSchemaRx, zipCourseAndTranslation } from './db/course';
 
 interface PullCheckpoint {
     id: number | string,
@@ -179,37 +179,50 @@ export class CourseService {
         });
     }
 
-    // TODO:
-    // async getCourses() {
-        // const data = await this.translationsCollection.find().exec();
-        // console.log(data)
-    // }
-
     async getCourses(): Promise<Course[]> {
-        throw new Error("WIP")
+        const dbCourses = await this.getDbCourses();
+        const dbTranslation = await this.getDbCourseTranslations();
+        const dbTranslationMap = new Map(
+            dbTranslation.map((t) => [t.courseId, t])
+        )
+
+        return dbCourses.flatMap((c) => {
+            const t = dbTranslationMap.get(c.id)
+            return t ? [zipCourseAndTranslation(c,t)] : []
+        })
     }
 
     async getCourse(id: number): Promise<Course | null> {
-        throw new Error("WIP")
+        const c = await this.getDbCourse(id)
+        if (c == null) return null;
+
+        const t = await this.getDbCourseTranslation(id)
+        if (t == null) return null;
+
+        return zipCourseAndTranslation(c, t)
     }
 
     async getDbCourses(): Promise<DbCourse[]> {
-        throw new Error("WIP")
+        return this.coursesCollection.find().exec()
     }
 
     async getDbCourse(id: number): Promise<DbCourse | null> {
-        throw new Error("WIP")
+        return this.coursesCollection.findOne(String(id)).exec()
     }
 
     async getDbCourseTranslations(): Promise<DbCourseTranslation[]> {       
-        throw new Error("WIP")
+        return this.translationsCollection.find({
+            selector: { lang: this.language }
+        }).exec();
     }
 
     async getDbCourseTranslation(id: number): Promise<DbCourseTranslation | null> {
-        throw new Error("WIP")
+        return this.translationsCollection.findOne(String(id)).exec()
     }
 
     async getDbCourseTranslationForCourse(courseId: number): Promise<DbCourseTranslation | null> {
-        throw new Error("WIP")
+        return this.translationsCollection.findOne({
+            selector: { courseId: String(courseId), lang: this.language }
+        }).exec()
     }
 }
