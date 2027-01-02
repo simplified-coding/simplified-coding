@@ -1,0 +1,3 @@
+import { cssClassesToArray } from "./@spartan-ng_brain_core.js";
+import { a as BrnDialogImports, c as BrnDialogService, d as defaultOptions, f as injectBrnDialogContext, i as BrnDialogDescription, l as BrnDialogTitle, m as provideBrnDialogDefaultOptions, n as BrnDialogClose, o as BrnDialogOverlay, p as injectBrnDialogDefaultOptions, r as BrnDialogContent, s as BrnDialogRef, t as BrnDialog, u as BrnDialogTrigger } from "./spartan-ng-brain-dialog-KNKibZIH.js";
+export { BrnDialog, BrnDialogClose, BrnDialogContent, BrnDialogDescription, BrnDialogImports, BrnDialogOverlay, BrnDialogRef, BrnDialogService, BrnDialogTitle, BrnDialogTrigger, cssClassesToArray, defaultOptions, injectBrnDialogContext, injectBrnDialogDefaultOptions, provideBrnDialogDefaultOptions };

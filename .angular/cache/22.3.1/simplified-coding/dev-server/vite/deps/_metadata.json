@@ -1,0 +1,270 @@
+{
+  "hash": "caa0eaed",
+  "configHash": "2b2c25cc",
+  "lockfileHash": "9f558c99",
+  "browserHash": "4401e0d6",
+  "optimized": {
+    "@angular/cdk/overlay": {
+      "src": "../../../../../../../node_modules/.pnpm/@angular+cdk@22.0.0_@angular+common@22.3.3_@angular+core@22.3.3_@angular+compiler@22.3._75a13bbe732f80312227aa4bed54e225/node_modules/@angular/cdk/fesm2022/overlay.mjs",
+      "file": "@angular_cdk_overlay.js",
+      "fileHash": "0728885d",
+      "needsInterop": false
+    },
+    "@angular/common": {
+      "src": "../../../../../../../node_modules/.pnpm/@angular+common@22.3.3_@angular+core@22.3.3_@angular+compiler@22.3.3_rxjs@7.8.2__rxjs@7.8.2/node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "1331ea39",
+      "needsInterop": false
+    },
+    "@angular/common/http": {
+      "src": "../../../../../../../node_modules/.pnpm/@angular+common@22.3.3_@angular+core@22.3.3_@angular+compiler@22.3.3_rxjs@7.8.2__rxjs@7.8.2/node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "dea9b1ff",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../../node_modules/.pnpm/@angular+core@22.3.3_@angular+compiler@22.3.3_rxjs@7.8.2/node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "fafea1f2",
+      "needsInterop": false
+    },
+    "@angular/core/rxjs-interop": {
+      "src": "../../../../../../../node_modules/.pnpm/@angular+core@22.3.3_@angular+compiler@22.3.3_rxjs@7.8.2/node_modules/@angular/core/fesm2022/rxjs-interop.mjs",
+      "file": "@angular_core_rxjs-interop.js",
+      "fileHash": "7c3cd52c",
+      "needsInterop": false
+    },
+    "@angular/localize/init": {
+      "src": "../../../../../../../node_modules/.pnpm/@angular+localize@22.3.4_@angular+compiler-cli@22.3.3_@angular+compiler@22.3.3_typescri_736f502eb4e7f77de7c6c8c7be9a6b9e/node_modules/@angular/localize/fesm2022/init.mjs",
+      "file": "@angular_localize_init.js",
+      "fileHash": "cd5197bb",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../../node_modules/.pnpm/@angular+platform-browser@22.3.3_@angular+common@22.3.3_@angular+core@22.3.3_@angular+c_5a97012eb32266368b226227057f6582/node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "11a5dacb",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../../node_modules/.pnpm/@angular+router@22.3.3_@angular+common@22.3.3_@angular+core@22.3.3_@angular+compiler@22_9c00c5a53a2c23c81bddb515bba9f4eb/node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "f339d61f",
+      "needsInterop": false
+    },
+    "@ng-icons/core": {
+      "src": "../../../../../../../node_modules/.pnpm/@ng-icons+core@32.5.0_@angular+common@22.3.3_@angular+core@22.3.3_@angular+compiler@22._4d8b33809245d332c24788f66ed5ac67/node_modules/@ng-icons/core/fesm2022/ng-icons-core.mjs",
+      "file": "@ng-icons_core.js",
+      "fileHash": "9b20c6be",
+      "needsInterop": false
+    },
+    "@ng-icons/devicon/original": {
+      "src": "../../../../../../../node_modules/.pnpm/@ng-icons+devicon@36.2.0_@ng-icons+core@32.5.0_@angular+common@22.3.3_@angular+core@22._eb0a7d1929e7fa259bc7ed575d40d749/node_modules/@ng-icons/devicon/fesm2022/ng-icons-devicon-original.mjs",
+      "file": "@ng-icons_devicon_original.js",
+      "fileHash": "8fba2186",
+      "needsInterop": false
+    },
+    "@ng-icons/devicon/plain": {
+      "src": "../../../../../../../node_modules/.pnpm/@ng-icons+devicon@36.2.0_@ng-icons+core@32.5.0_@angular+common@22.3.3_@angular+core@22._eb0a7d1929e7fa259bc7ed575d40d749/node_modules/@ng-icons/devicon/fesm2022/ng-icons-devicon-plain.mjs",
+      "file": "@ng-icons_devicon_plain.js",
+      "fileHash": "475b6cab",
+      "needsInterop": false
+    },
+    "@ng-icons/lucide": {
+      "src": "../../../../../../../node_modules/.pnpm/@ng-icons+lucide@32.5.0/node_modules/@ng-icons/lucide/fesm2022/ng-icons-lucide.mjs",
+      "file": "@ng-icons_lucide.js",
+      "fileHash": "30a116f9",
+      "needsInterop": false
+    },
+    "@ng-icons/material-symbols/outline": {
+      "src": "../../../../../../../node_modules/.pnpm/@ng-icons+material-symbols@36.2.0_@ng-icons+core@32.5.0_@angular+common@22.3.3_@angular_a22d69bbdae5c90e320795649872bcc2/node_modules/@ng-icons/material-symbols/fesm2022/ng-icons-material-symbols-outline.mjs",
+      "file": "@ng-icons_material-symbols_outline.js",
+      "fileHash": "5c698881",
+      "needsInterop": false
+    },
+    "@spartan-ng/brain/button": {
+      "src": "../../../../../../../node_modules/.pnpm/@spartan-ng+brain@1.11.3_@angular+cdk@22.0.0_@angular+common@22.3.3_@angular+core@22.3._c15d1f77941e7b05402904113c343fe8/node_modules/@spartan-ng/brain/fesm2022/spartan-ng-brain-button.mjs",
+      "file": "@spartan-ng_brain_button.js",
+      "fileHash": "7e0500f7",
+      "needsInterop": false
+    },
+    "@spartan-ng/brain/core": {
+      "src": "../../../../../../../node_modules/.pnpm/@spartan-ng+brain@1.11.3_@angular+cdk@22.0.0_@angular+common@22.3.3_@angular+core@22.3._c15d1f77941e7b05402904113c343fe8/node_modules/@spartan-ng/brain/fesm2022/spartan-ng-brain-core.mjs",
+      "file": "@spartan-ng_brain_core.js",
+      "fileHash": "8c557134",
+      "needsInterop": false
+    },
+    "@spartan-ng/brain/dialog": {
+      "src": "../../../../../../../node_modules/.pnpm/@spartan-ng+brain@1.11.3_@angular+cdk@22.0.0_@angular+common@22.3.3_@angular+core@22.3._c15d1f77941e7b05402904113c343fe8/node_modules/@spartan-ng/brain/fesm2022/spartan-ng-brain-dialog.mjs",
+      "file": "@spartan-ng_brain_dialog.js",
+      "fileHash": "c96f1189",
+      "needsInterop": false
+    },
+    "@spartan-ng/brain/drawer": {
+      "src": "../../../../../../../node_modules/.pnpm/@spartan-ng+brain@1.11.3_@angular+cdk@22.0.0_@angular+common@22.3.3_@angular+core@22.3._c15d1f77941e7b05402904113c343fe8/node_modules/@spartan-ng/brain/fesm2022/spartan-ng-brain-drawer.mjs",
+      "file": "@spartan-ng_brain_drawer.js",
+      "fileHash": "c108bd73",
+      "needsInterop": false
+    },
+    "@spartan-ng/brain/navigation-menu": {
+      "src": "../../../../../../../node_modules/.pnpm/@spartan-ng+brain@1.11.3_@angular+cdk@22.0.0_@angular+common@22.3.3_@angular+core@22.3._c15d1f77941e7b05402904113c343fe8/node_modules/@spartan-ng/brain/fesm2022/spartan-ng-brain-navigation-menu.mjs",
+      "file": "@spartan-ng_brain_navigation-menu.js",
+      "fileHash": "6d7c2f79",
+      "needsInterop": false
+    },
+    "@spartan-ng/brain/separator": {
+      "src": "../../../../../../../node_modules/.pnpm/@spartan-ng+brain@1.11.3_@angular+cdk@22.0.0_@angular+common@22.3.3_@angular+core@22.3._c15d1f77941e7b05402904113c343fe8/node_modules/@spartan-ng/brain/fesm2022/spartan-ng-brain-separator.mjs",
+      "file": "@spartan-ng_brain_separator.js",
+      "fileHash": "c7c0f708",
+      "needsInterop": false
+    },
+    "@spartan-ng/brain/sonner": {
+      "src": "../../../../../../../node_modules/.pnpm/@spartan-ng+brain@1.11.3_@angular+cdk@22.0.0_@angular+common@22.3.3_@angular+core@22.3._c15d1f77941e7b05402904113c343fe8/node_modules/@spartan-ng/brain/fesm2022/spartan-ng-brain-sonner.mjs",
+      "file": "@spartan-ng_brain_sonner.js",
+      "fileHash": "56ccb4da",
+      "needsInterop": false
+    },
+    "class-variance-authority": {
+      "src": "../../../../../../../node_modules/.pnpm/class-variance-authority@0.7.1/node_modules/class-variance-authority/dist/index.mjs",
+      "file": "class-variance-authority.js",
+      "fileHash": "5b092d2f",
+      "needsInterop": false
+    },
+    "cn": {
+      "src": "../../../../../../../node_modules/.pnpm/cn@0.5.2/node_modules/cn/dist/index.js",
+      "file": "cn.js",
+      "fileHash": "bb7cc3f0",
+      "needsInterop": false
+    },
+    "rxdb/plugins/core": {
+      "src": "../../../../../../../node_modules/.pnpm/rxdb@17.7.2_@angular+core@22.3.3_@angular+compiler@22.3.3_rxjs@7.8.2__rxjs@7.8.2_typescript@6.0.3/node_modules/rxdb/dist/esm/index.js",
+      "file": "rxdb_plugins_core.js",
+      "fileHash": "53bd0534",
+      "needsInterop": false
+    },
+    "rxdb/plugins/dev-mode": {
+      "src": "../../../../../../../node_modules/.pnpm/rxdb@17.7.2_@angular+core@22.3.3_@angular+compiler@22.3.3_rxjs@7.8.2__rxjs@7.8.2_typescript@6.0.3/node_modules/rxdb/dist/esm/plugins/dev-mode/index.js",
+      "file": "rxdb_plugins_dev-mode.js",
+      "fileHash": "672c03f9",
+      "needsInterop": false
+    },
+    "rxdb/plugins/migration-schema": {
+      "src": "../../../../../../../node_modules/.pnpm/rxdb@17.7.2_@angular+core@22.3.3_@angular+compiler@22.3.3_rxjs@7.8.2__rxjs@7.8.2_typescript@6.0.3/node_modules/rxdb/dist/esm/plugins/migration-schema/index.js",
+      "file": "rxdb_plugins_migration-schema.js",
+      "fileHash": "e3744832",
+      "needsInterop": false
+    },
+    "rxdb/plugins/replication-graphql": {
+      "src": "../../../../../../../node_modules/.pnpm/rxdb@17.7.2_@angular+core@22.3.3_@angular+compiler@22.3.3_rxjs@7.8.2__rxjs@7.8.2_typescript@6.0.3/node_modules/rxdb/dist/esm/plugins/replication-graphql/index.js",
+      "file": "rxdb_plugins_replication-graphql.js",
+      "fileHash": "97756523",
+      "needsInterop": false
+    },
+    "rxdb/plugins/storage-dexie": {
+      "src": "../../../../../../../node_modules/.pnpm/rxdb@17.7.2_@angular+core@22.3.3_@angular+compiler@22.3.3_rxjs@7.8.2__rxjs@7.8.2_typescript@6.0.3/node_modules/rxdb/dist/esm/plugins/storage-dexie/index.js",
+      "file": "rxdb_plugins_storage-dexie.js",
+      "fileHash": "4942f2e3",
+      "needsInterop": false
+    },
+    "rxdb/plugins/validate-ajv": {
+      "src": "../../../../../../../node_modules/.pnpm/rxdb@17.7.2_@angular+core@22.3.3_@angular+compiler@22.3.3_rxjs@7.8.2__rxjs@7.8.2_typescript@6.0.3/node_modules/rxdb/dist/esm/plugins/validate-ajv/index.js",
+      "file": "rxdb_plugins_validate-ajv.js",
+      "fileHash": "ab1e4510",
+      "needsInterop": false
+    },
+    "rxjs": {
+      "src": "../../../../../../../node_modules/.pnpm/rxjs@7.8.2/node_modules/rxjs/dist/esm5/index.js",
+      "file": "rxjs.js",
+      "fileHash": "f3b32fac",
+      "needsInterop": false
+    },
+    "zod": {
+      "src": "../../../../../../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/index.js",
+      "file": "zod.js",
+      "fileHash": "f7aac52a",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "_a11y-module-chunk-CafJNZqJ": {
+      "file": "_a11y-module-chunk-CafJNZqJ.js",
+      "isDynamicEntry": false
+    },
+    "_resource-chunk-BEsHXBo4": {
+      "file": "_resource-chunk-BEsHXBo4.js",
+      "isDynamicEntry": false
+    },
+    "_xhr-chunk-Ct67WTmr": {
+      "file": "_xhr-chunk-Ct67WTmr.js",
+      "isDynamicEntry": false
+    },
+    "bidi-CxmA89hr": {
+      "file": "bidi-CxmA89hr.js",
+      "isDynamicEntry": false
+    },
+    "broadcast-channel-1duSSA3b": {
+      "file": "broadcast-channel-1duSSA3b.js",
+      "isDynamicEntry": false
+    },
+    "common-VSVAezci": {
+      "file": "common-VSVAezci.js",
+      "isDynamicEntry": false
+    },
+    "core-BPkKAI2l": {
+      "file": "core-BPkKAI2l.js",
+      "isDynamicEntry": false
+    },
+    "esm5-D9g3uY8u": {
+      "file": "esm5-D9g3uY8u.js",
+      "isDynamicEntry": false
+    },
+    "http-CZRH5Ijb": {
+      "file": "http-CZRH5Ijb.js",
+      "isDynamicEntry": false
+    },
+    "leader-election-6gNra0Ku": {
+      "file": "leader-election-6gNra0Ku.js",
+      "isDynamicEntry": false
+    },
+    "overlay-DWPUkUla": {
+      "file": "overlay-DWPUkUla.js",
+      "isDynamicEntry": false
+    },
+    "platform-browser-PJYHrGvf": {
+      "file": "platform-browser-PJYHrGvf.js",
+      "isDynamicEntry": false
+    },
+    "plugin-helpers-DlPZqKgH": {
+      "file": "plugin-helpers-DlPZqKgH.js",
+      "isDynamicEntry": false
+    },
+    "replication-protocol-BqPcWWSe": {
+      "file": "replication-protocol-BqPcWWSe.js",
+      "isDynamicEntry": false
+    },
+    "rolldown-runtime-DQp2zzRu": {
+      "file": "rolldown-runtime-DQp2zzRu.js",
+      "isDynamicEntry": false
+    },
+    "rx-database-By8OzRNS": {
+      "file": "rx-database-By8OzRNS.js",
+      "isDynamicEntry": false
+    },
+    "rx-schema-helper-36DVWOSL": {
+      "file": "rx-schema-helper-36DVWOSL.js",
+      "isDynamicEntry": false
+    },
+    "rx-storage-multiinstance-BFd3G2zC": {
+      "file": "rx-storage-multiinstance-BFd3G2zC.js",
+      "isDynamicEntry": false
+    },
+    "spartan-ng-brain-dialog-KNKibZIH": {
+      "file": "spartan-ng-brain-dialog-KNKibZIH.js",
+      "isDynamicEntry": false
+    },
+    "src-DKh01wpU": {
+      "file": "src-DKh01wpU.js",
+      "isDynamicEntry": false
+    }
+  }
+}
