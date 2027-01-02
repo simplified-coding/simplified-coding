@@ -25,8 +25,10 @@
     "katex": "^0.16.21",
     "pyodide": "^0.23.4",
     "remark-docx": "^0.1.6",
+    "remark-parse": "^11.0.0",
     "string-strip-html": "^13.4.7",
-    "svg-pan-zoom": "^3.6.1"
+    "svg-pan-zoom": "^3.6.1",
+    "unified": "^11.0.6"
   },
   "description": "Welcome! Here you'll find all the files for our website. Feel free to play around and make Simplified Coding yours!",
   "main": "index.js",
